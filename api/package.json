@@ -1,0 +1,10 @@
+{
+  "name": "neetara-catalog-upload",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/functions/upload-catalog.js",
+  "dependencies": {
+    "@azure/functions": "^4.7.2",
+    "exceljs": "^4.4.0"
+  }
+}

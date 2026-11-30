@@ -11,6 +11,7 @@ import Events from "./pages/Events";
 import NotFound from "./pages/NotFound";
 import Cart from "./pages/Cart";
 import { CartProvider } from "./lib/cart";
+import ManageCatalog from "./pages/ManageCatalog";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/items" element={<Items />} />
           <Route path="/items/:id" element={<ItemDetail />} />
           <Route path="/cart" element={<Cart />} />
+          <Route path="/manage-catalog" element={<ManageCatalog />} />
           <Route path="/events" element={<Events />} />
           <Route path="/about" element={<About />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
