@@ -4,10 +4,12 @@ import { ArrowLeft, MessageCircle } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import { getProduct } from "@/lib/products";
 import { Button } from "@/components/ui/button";
+import { useCart } from "@/lib/cart";
 
 const ItemDetail = () => {
   const { id } = useParams<{ id: string }>();
   const product = getProduct(id || "");
+  const { add } = useCart();
 
   useEffect(() => {
     document.title = product
@@ -48,7 +50,7 @@ const ItemDetail = () => {
             {/* Image */}
             <div className="aspect-square bg-muted rounded-2xl overflow-hidden shadow-soft">
               <img
-                src={product.image}
+                src={product.image || "/placeholder.svg"}
                 alt={product.name}
                 className="w-full h-full object-cover"
               />
@@ -87,6 +89,9 @@ const ItemDetail = () => {
                   Buy Now via WhatsApp
                 </Button>
               </a>
+              <Button variant="outline" size="lg" className="w-full mt-3" onClick={() => add(product)}>
+                Add to bag
+              </Button>
             </div>
           </div>
         </div>

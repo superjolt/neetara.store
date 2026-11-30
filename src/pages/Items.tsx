@@ -3,8 +3,6 @@ import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import { products } from "@/lib/products";
 
-const categories = ["All", "Sarees", "Churidar"];
-
 const Items = () => {
   const [activeCategory, setActiveCategory] = useState("All");
 
@@ -13,6 +11,7 @@ const Items = () => {
   }, []);
 
   const filtered = activeCategory === "All" ? products : products.filter((p) => p.category === activeCategory);
+  const categories = ["All", ...new Set(products.map((product) => product.category))];
 
   return (
     <div className="min-h-screen bg-background">
@@ -53,7 +52,7 @@ const Items = () => {
               >
                 <div className="aspect-square bg-muted overflow-hidden">
                   <img
-                    src={product.image}
+                    src={product.image || "/placeholder.svg"}
                     alt={product.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     loading="lazy"
