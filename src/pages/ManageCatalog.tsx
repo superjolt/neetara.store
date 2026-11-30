@@ -53,7 +53,7 @@ const ManageCatalog = () => {
       <Button type="submit" disabled={busy}>{busy ? "Uploading…" : "Validate and publish"}</Button>
       {message && <p role="status" className={error ? "text-destructive" : "text-primary"}>{message}</p>}
     </form>
-    <p className="mt-6 text-sm text-muted-foreground">The workbook has two tabs: Products and Events. Keep the header names as they are. Enter product details separated by |. Remove a row to remove that item from the site.</p>
+    <p className="mt-6 text-sm text-muted-foreground">The workbook has two tabs: Products and Events. Keep the header names as they are. In Products, insert one picture into the image cell in that product's row (the image column is D); the picture will be added to the site automatically. Enter product details separated by |. Remove a row to remove that item from the site.</p>
     <Link to="/" className="inline-block mt-6 text-primary underline">Back to Neetara</Link>
   </main></div>;
 };

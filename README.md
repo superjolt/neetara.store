@@ -6,7 +6,7 @@ i built it for her for fun though
 ## Updating the shop from Excel
 
 1. Open `/manage-catalog` on the published site and download the current workbook.
-2. Edit the `Products` and/or `Events` tab in Excel. Keep the tab names and first-row headers unchanged. Product `details` are separated with `|`; prices are numbers; images can be a site path or a full image URL. Delete a row to remove an entry.
+2. Edit the `Products` and/or `Events` tab in Excel. Keep the tab names and first-row headers unchanged. Product `details` are separated with `|`; prices are numbers. To add a product photo, insert one picture into that product's cell in the `image` column (column D). Use PNG, JPEG, or GIF. The upload saves the picture under `public/products/` and writes its site path into the catalog. A typed URL in the image cell is also supported. Delete a row to remove an entry.
 3. Upload the workbook at `/manage-catalog` and enter the private upload key. The function validates the workbook, writes `public/content.json` to the `main` branch, and the existing Azure workflow deploys the new catalog.
 
 ### One-time Azure setup
