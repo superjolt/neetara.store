@@ -9,11 +9,14 @@ import Items from "./pages/Items";
 import ItemDetail from "./pages/ItemDetail";
 import Events from "./pages/Events";
 import NotFound from "./pages/NotFound";
+import Cart from "./pages/Cart";
+import { CartProvider } from "./lib/cart";
 
 const queryClient = new QueryClient();
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
+    <CartProvider>
     <TooltipProvider>
       <Toaster />
       <Sonner />
@@ -22,6 +25,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/items" element={<Items />} />
           <Route path="/items/:id" element={<ItemDetail />} />
+          <Route path="/cart" element={<Cart />} />
           <Route path="/events" element={<Events />} />
           <Route path="/about" element={<About />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
@@ -29,6 +33,7 @@ const App = () => (
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
+    </CartProvider>
   </QueryClientProvider>
 );
 
