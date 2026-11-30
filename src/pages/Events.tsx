@@ -1,19 +1,12 @@
 import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import { CalendarDays } from "lucide-react";
+import content from "../../public/content.json";
 
-const events = [
-  {
-    title: "Neetara Pop-Up Store – Kochi",
-    date: "March 22–23, 2026",
-    description: "Visit us at Lulu Mall, Kochi for an exclusive preview of our new Summer collection. Special launch-day discounts available!",
-  },
-  {
-    title: "Saree Draping Workshop",
-    date: "April 5, 2026",
-    description: "Join our free online workshop and learn 5 elegant draping styles. Open to all — register via WhatsApp.",
-  },
-];
+const events = content.events.filter((event) => {
+  const parsed = new Date(event.date.replace(/–.*/, "").trim());
+  return Number.isNaN(parsed.getTime()) || parsed >= new Date(new Date().toDateString());
+});
 
 const Events = () => {
   useEffect(() => {
@@ -38,9 +31,9 @@ const Events = () => {
             </p>
           ) : (
             <div className="space-y-6">
-              {events.map((event, i) => (
+              {events.map((event) => (
                 <div
-                  key={i}
+                  key={event.id}
                   className="rounded-xl border border-border bg-card p-6 shadow-sm"
                 >
                   <div className="flex items-start gap-4">
