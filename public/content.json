@@ -2,81 +2,24 @@
   "products": [
     {
       "id": "1",
-      "name": "Modal Shirt Short Kaftan Blue",
-      "price": 1550,
+      "name": "verity",
+      "price": 1234,
       "image": "",
-      "category": "Readymades",
-      "description": "Modal Ajrakh design natural dyed silk fabric shirt kaftan",
+      "category": "Sigmacategory",
+      "description": "auraboy",
       "details": [
-        "Modal silk",
-        "Dry clean only"
-      ]
-    },
-    {
-      "id": "2",
-      "name": "Modal long shirt kaftan",
-      "price": 2350,
-      "image": "/placeholder.svg",
-      "category": "Readymades",
-      "description": "Modal Ajrakh design natural dyed silk fabric shirt kaftan",
-      "details": [
-        "Dry clean only"
-      ]
-    },
-    {
-      "id": "3",
-      "name": "A Line Cotton Kurta",
-      "price": 1450,
-      "image": "/placeholder.svg",
-      "category": "Readymades",
-      "description": "Comfortable cotton kurta with A line pattern",
-      "details": [
-        "Pure cotton fabric",
-        "Machine washable"
-      ]
-    },
-    {
-      "id": "4",
-      "name": "Premium Silk One piece Dresss",
-      "price": 2850,
-      "image": "/placeholder.svg",
-      "category": "Readymades",
-      "description": "Stunning designer Silk One piece silhouette.",
-      "details": [
-        "Silk fabric with lining",
-        "Dry clean Only"
-      ]
-    },
-    {
-      "id": "6",
-      "name": "Chikankari Palazzo Kurta Set",
-      "price": 1850,
-      "image": "/placeholder.svg",
-      "category": "Readymades",
-      "description": "Trendy Chikankari palazzo kurta coord set perfect for casual and festive wear.",
-      "details": [
-        "Rayon fabric",
-        "Kurta & palazzo included",
-        "Dry wash recommended"
+        "hawk tuah spit on dat thang"
       ]
     }
   ],
   "events": [
     {
       "id": "1",
-      "title": "Neetara Pop-Up Store – Kochi",
-      "date": "March 22–23, 2026",
-      "time": "",
-      "place": "Lulu Mall, Kochi",
-      "description": "Exclusive preview of our new Summer collection. Special launch-day discounts available!"
-    },
-    {
-      "id": "2",
-      "title": "Saree Draping Workshop",
-      "date": "April 5, 2026",
-      "time": "",
-      "place": "Online",
-      "description": "Join our free workshop and learn 5 elegant draping styles. Open to all — register via WhatsApp."
+      "title": "event1",
+      "date": "Sun Jul 06 6741 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "time": "Sat Dec 30 1899 21:10:00 GMT+0000 (Coordinated Universal Time)",
+      "place": "nebraska big shoes jefferson",
+      "description": "lawd have mercy"
     }
   ]
 }
