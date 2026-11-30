@@ -1,25 +1,4 @@
 {
-  "products": [
-    {
-      "id": "1",
-      "name": "verity",
-      "price": 1234,
-      "image": "",
-      "category": "Sigmacategory",
-      "description": "auraboy",
-      "details": [
-        "hawk tuah spit on dat thang"
-      ]
-    }
-  ],
-  "events": [
-    {
-      "id": "1",
-      "title": "event1",
-      "date": "Sun Jul 06 6741 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "time": "Sat Dec 30 1899 21:10:00 GMT+0000 (Coordinated Universal Time)",
-      "place": "nebraska big shoes jefferson",
-      "description": "lawd have mercy"
-    }
-  ]
+  "products": [],
+  "events": []
 }
