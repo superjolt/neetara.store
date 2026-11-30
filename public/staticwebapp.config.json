@@ -1,0 +1,12 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/assets/*",
+      "/content.json",
+      "/favicon.ico",
+      "/placeholder.svg",
+      "/robots.txt"
+    ]
+  }
+}
